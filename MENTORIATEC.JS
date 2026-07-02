@@ -1,0 +1,37 @@
+const senha = "123456";
+let tentativas = 3;
+
+do {const senha = "123456";
+let tentativas = 3;
+
+do {
+    let confirmaSenha = prompt("Informe sua senha:");
+
+    if (confirmaSenha === senha) {
+        console.log("Acesso permitido!");
+        break;
+    } else {
+        tentativas--;
+        console.log(`Senha incorreta. Restam ${tentativas} tentativa(s).`);
+    }
+
+} while (tentativas > 0);
+
+if (tentativas === 0) {
+    console.log("Acesso bloqueado. Número máximo de tentativas atingido.");
+}
+    let confirmaSenha = prompt("Informe sua senha:");
+
+    if (confirmaSenha === senha) {
+        console.log("Acesso permitido!");
+        break;
+    } else {
+        tentativas--;
+        console.log(`Senha incorreta. Restam ${tentativas} tentativa(s).`);
+    }
+
+} while (tentativas > 0);
+
+if (tentativas === 0) {
+    console.log("Acesso bloqueado. Número máximo de tentativas atingido.");
+}
